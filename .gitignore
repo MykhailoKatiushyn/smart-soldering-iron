@@ -1,0 +1,22 @@
+# KiCad temporary and backup files
+*.kicad_prl
+*-save.kicad_pcb
+*-save.kicad_sch
+*_autosave-*
+*.bak
+*.bck
+fp-info-cache
+
+# Build & Firmware output
+build/
+bin/
+*.elf
+*.bin
+*.hex
+*.map
+*.o
+
+# OS & Editor files
+.vscode/
+.DS_Store
+Thumbs.db
