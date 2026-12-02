@@ -16,6 +16,11 @@ bin/
 *.map
 *.o
 
+
+#TEMP
+docs/
+hardware/
+
 # OS & Editor files
 .vscode/
 .DS_Store
